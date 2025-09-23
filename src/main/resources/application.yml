@@ -3,6 +3,10 @@ server:
 spring:
   application:
     name: config-service
+
+  profiles:
+    active: "git"
+
   cloud:
     config:
       server:
@@ -10,6 +14,7 @@ spring:
           uri: https://github.com/yonggyo1125/project-configs
           default-label: main
           basedir: configs
+          clone-on-start: true
 
 management:
   endpoints:
