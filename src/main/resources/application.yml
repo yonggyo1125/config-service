@@ -10,7 +10,6 @@ spring:
           uri: https://github.com/yonggyo1125/project-configs
           default-label: main
           basedir: configs
-          clone-on-start: true
 
 management:
   endpoints:
